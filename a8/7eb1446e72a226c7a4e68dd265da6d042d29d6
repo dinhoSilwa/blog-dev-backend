@@ -1,0 +1,14 @@
+main.py
+  h_8e5d3e2ce230b9 1-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.11",
+  "base_commit_sha": "a87eb1446e72a226c7a4e68dd265da6d042d29d6",
+  "prompts": {},
+  "humans": {
+    "h_8e5d3e2ce230b9": {
+      "author": "Claudio Silwa <claudiosilva.one@gmail.com>"
+    }
+  }
+}
